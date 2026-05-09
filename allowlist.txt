@@ -25,6 +25,8 @@ js-agent.newrelic.com
 www.googletagmanager.com
 licensing.bitmovin.com
 prf.hn
+ds1.nl
+www.ds1.nl
 www.prf.hn
 prd.jwpltx.com
 wl.spotify.com
