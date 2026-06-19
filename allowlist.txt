@@ -38,3 +38,4 @@ cdn-settings.segment.com
 vc.hotjar.io
 cookie-cdn.cookiepro.com
 bam.eu01.nr-data.net
+msmetrics.ws.sonos.com
